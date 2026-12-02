@@ -48,10 +48,7 @@ Investigated how litter types and environmental conditions affect UAV-based obje
   Oral presentation at the ACM Conference on Practice and Experience in Advanced Research Computing (PEARC26), 2026.  
   Received a PEARC26 Bridge Grant.
 
-- **Toward Progressive UAV-UGV Localization: Benchmarking UAV Cross-Image Variation.**  
-  Manuscript under review at the 10th IEEE International Conference on Robotic Computing & Communication (RoboticCC 2027).
-
- <p> 
+<p> 
    <img src="IMG_20260728_120052.jpg" alt="Research project photo" width="45%"> 
    <img src="IMG_20260729_135008.jpg" alt="Research project photo" width="45%">
  </p>
